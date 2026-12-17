@@ -1,0 +1,6 @@
+{
+  "name": "uni flow - University Mobile Student Portal",
+  "description": "High-end University Mobile Portal featuring academic registration, e-learning quizzes & question bank, gradebook, attendance QR, financial payments, and multi-language support.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

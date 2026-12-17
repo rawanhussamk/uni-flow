@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-uni-midnight: #010736;
+  --color-uni-navy: #0D1C42;
+  --color-uni-blue: #22396F;
+  --color-uni-cream: #FCF1D0;
+}
+
+:root {
+  --uni-midnight: #010736;
+  --uni-navy: #0D1C42;
+  --uni-blue: #22396F;
+  --uni-cream: #FCF1D0;
+}
+
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .scrollbar-none {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+/* Text scaling support for adjustable font sizes */
+html[data-text-size="normal"],
+:root[data-text-size="normal"] {
+  font-size: 16px;
+}
+
+html[data-text-size="large"],
+:root[data-text-size="large"] {
+  font-size: 18.5px;
+}
+
+html[data-text-size="xlarge"],
+:root[data-text-size="xlarge"] {
+  font-size: 21px;
+}
+
+/* High contrast & screen-reader visible focus ring */
+:focus-visible {
+  outline: 2px solid var(--uni-blue, #22396F);
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline: 2px solid var(--uni-cream, #FCF1D0);
+  outline-offset: 2px;
+}
+
+html[dir="rtl"] {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Cairo', 'Almarai', sans-serif;
+}
